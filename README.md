@@ -299,19 +299,7 @@ If the console script still doesn't work, try these alternatives:
 
 ## 🆘 Emergency Recovery
 
-If nothing works and you need to upload urgently:
-
-1. **Wait 24 hours** - Google Scholar issues often resolve automatically
-2. **Try from mobile** - Sometimes mobile version works when desktop fails
-3. **Use different account** - Try from a different Google account if available
-4. **Alternative platforms** - Consider uploading to ResearchGate, Academia.edu, or arXiv as backup
-
-## 📊 Success Rate Statistics
-
-Based on user reports:
-- **90%** of issues are resolved by following the troubleshooting steps above
-- **7%** require waiting for Google Scholar to resolve server issues
-- **3%** are account-specific and require Google support
+If nothing works and you need to upload urgently: **Wait 24 hours** - Google Scholar issues often resolve automatically
 
 ## 🔍 Still Not Working?
 
@@ -425,3 +413,4 @@ This script is provided as-is for educational and personal use. Use responsibly 
 **Happy Uploading! 🎉📚**
 
 *This script transforms a frustrating manual retry process into an automated, intelligent solution that handles Google Scholar's temporary system issues automatically.*
+
